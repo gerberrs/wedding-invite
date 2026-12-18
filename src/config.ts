@@ -35,25 +35,27 @@ export const config = {
     /** Optional: paste a Google Maps link. If empty, one is built from the address. */
     mapsUrl: '',
     image: {
-      src: '/images/4663.jpg',
+      src: '/images/venue.jpg',
       alt: 'The garden pavilion where the celebration will take place',
     } as Picture,
   },
 
   /** Section 4 — revealed word by word as you scroll. */
-  inviteLine: 'together with their families, we joyfully invite you to witness the beginning of our forever...',
+  inviteLine: 'together with our families, we joyfully invite you to celebrate the beginning of our forever.',
+  inviteNote: 'please join us as we tie the knot and begin our journey as one.',
+  fullNames: 'Andrew Nicole & Micah Fenille',
 
   story: {
     heading: 'our moments',
     text: '',
     /** 5 to 6 photos. The first one sits on top of the stack. */
     photos: [
-      { src: '/images/9917.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/4648.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/4668.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/p2.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/0166.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/9906.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/06.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/07.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/08.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/09.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/10.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/11.jpg', alt: 'Andrew and Micah' },
     ] as Picture[],
   },
 
@@ -75,25 +77,25 @@ export const config = {
   images: {
     /** Full-screen hero photo of the couple (landscape works best). */
     hero: {
-      src: '/images/4628.jpg',
+      src: '/images/01.jpg',
       alt: 'Andrew and Micah',
     } as Picture,
     /** Exactly 4 photos that slide over the corners of the hero card. */
     collage: [
-      { src: '/images/0166.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/4654.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/9906.jpg', alt: 'Andrew and Micah' },
-      { src: '/images/9909.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/02.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/03.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/04.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/05.jpg', alt: 'Andrew and Micah' },
     ] as Picture[],
     /** Polaroid that drops in above the date. */
     datePolaroid: {
-      src: '/images/p1.jpg',
+      src: '/images/12.jpg',
       alt: 'Andrew and Micah smiling',
       caption: 'save the date',
     } as Picture,
     /** Closing photo (shown in black and white automatically). */
     closing: {
-      src: '/images/4785.jpg',
+      src: '/images/last.jpg',
       alt: 'Andrew and Micah walking together',
     } as Picture,
   },
@@ -106,7 +108,7 @@ export const config = {
     title: 'Andrew & Micah · January 5, 2027',
     description: 'You are invited to celebrate the wedding of Andrew & Micah. Tap to open your invitation.',
     /** Preview image, ideally 1200×630. A /images/... path works once siteUrl is set. */
-    image: '/images/4628.jpg',
+    image: '/images/01.jpg',
     /**
      * Your live address, e.g. "https://amelia-and-julian.vercel.app".
      * Needed to turn /images/... paths into full URLs for link previews.

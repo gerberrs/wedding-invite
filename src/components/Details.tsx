@@ -43,7 +43,7 @@ export function Entourage() {
       <Heading title="the entourage" sub="the Ditan–Miranda nuptials" />
       <div className="grid gap-x-10 md:grid-cols-2">
         <Group title="Bride’s Parents">{lines(['Mr. Cornelio L. Ditan', 'Mrs. Fe V. Ditan'])}</Group>
-        <Group title="Groom’s Parents">{lines(['Mr. Elmerito D. Miranda', 'Mrs. Maria Azucena Q. Miranda'])}</Group>
+        <Group title="Groom’s Parents">{lines(['Mr. Elmerito D. Miranda', 'Mrs. Ma. Azucena Q. Miranda'])}</Group>
       </div>
       <Group title="Life Godparents">
         <div className="grid grid-cols-2 gap-x-6">
@@ -64,12 +64,12 @@ export function Entourage() {
         ))}
       </Group>
       <div className="grid gap-x-10 md:grid-cols-2">
-        <Group title="Groomsmen">{lines(['Mr. Cyd Dorado', 'Mr. Robinhood Jevons Martirez'])}</Group>
+        <Group title="Groomsmen">{lines(['Mr. Cyd Dorado'])}</Group>
         <Group title="Bridesmaid">{lines(['Ms. Ashley Higayon'])}</Group>
         <Group title="Flower Grandmas">{lines(['Mrs. Estelita Ditan', 'Mrs. Bienvenida Quinagon'])}</Group>
         <Group title="Ring Bearer">{lines(['Euan Caleb Pajarillo'])}</Group>
-        <Group title="Coin Bearer">{lines(['Mark Cronielle Ditan'])}</Group>
-        <Group title="Bible Bearer">{lines(['Ma. Angeli Clarisse Miranda'])}</Group>
+        <Group title="Coin Bearer">{lines(['Mr. Mark Cronielle Ditan'])}</Group>
+        <Group title="Bible Bearer">{lines(['Ms. Ma. Angeli Clarisse Miranda'])}</Group>
       </div>
     </section>
   )
