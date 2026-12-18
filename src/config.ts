@@ -35,7 +35,7 @@ export const config = {
     /** Optional: paste a Google Maps link. If empty, one is built from the address. */
     mapsUrl: '',
     image: {
-      src: 'https://picsum.photos/seed/wedding-venue/1600/1100',
+      src: '/images/4663.jpg',
       alt: 'The garden pavilion where the celebration will take place',
     } as Picture,
   },
@@ -51,12 +51,12 @@ export const config = {
       'spoiled dog later, we are ready for our next chapter, and we would love for you to be there.',
     /** 5 to 6 photos. The first one sits on top of the stack. */
     photos: [
-      { src: 'https://picsum.photos/seed/story-1/800/1000', alt: 'Our first photo together', caption: '2019' },
-      { src: 'https://picsum.photos/seed/story-2/800/1000', alt: 'A trip to the beach', caption: 'la union' },
-      { src: 'https://picsum.photos/seed/story-3/800/1000', alt: 'Coffee on a Sunday morning', caption: 'sundays' },
-      { src: 'https://picsum.photos/seed/story-4/800/1000', alt: 'Hiking in the mountains', caption: 'sagada' },
-      { src: 'https://picsum.photos/seed/story-5/800/1000', alt: 'Our dog', caption: 'mochi' },
-      { src: 'https://picsum.photos/seed/story-6/800/1000', alt: 'The proposal', caption: 'she said yes' },
+      { src: '/images/9917.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/4648.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/4668.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/p2.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/0166.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/9906.jpg', alt: 'Andrew and Micah' },
     ] as Picture[],
   },
 
@@ -78,25 +78,25 @@ export const config = {
   images: {
     /** Full-screen hero photo of the couple (landscape works best). */
     hero: {
-      src: 'https://picsum.photos/seed/wedding-hero/1600/1067',
+      src: '/images/4628.jpg',
       alt: 'Andrew and Micah',
     } as Picture,
     /** Exactly 4 photos that slide over the corners of the hero card. */
     collage: [
-      { src: 'https://picsum.photos/seed/collage-1/600/750', alt: 'Laughing together' },
-      { src: 'https://picsum.photos/seed/collage-2/600/750', alt: 'Holding hands' },
-      { src: 'https://picsum.photos/seed/collage-3/600/750', alt: 'A quiet moment' },
-      { src: 'https://picsum.photos/seed/collage-4/600/750', alt: 'Dancing in the kitchen' },
+      { src: '/images/0166.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/4654.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/9906.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/9909.jpg', alt: 'Andrew and Micah' },
     ] as Picture[],
     /** Polaroid that drops in above the date. */
     datePolaroid: {
-      src: 'https://picsum.photos/seed/save-the-date/800/1000',
+      src: '/images/p1.jpg',
       alt: 'Andrew and Micah smiling',
       caption: 'save the date',
     } as Picture,
     /** Closing photo (shown in black and white automatically). */
     closing: {
-      src: 'https://picsum.photos/seed/wedding-closing/1600/1067',
+      src: '/images/4785.jpg',
       alt: 'Andrew and Micah walking together',
     } as Picture,
   },
@@ -109,7 +109,7 @@ export const config = {
     title: 'Andrew & Micah · January 5, 2027',
     description: 'You are invited to celebrate the wedding of Andrew & Micah. Tap to open your invitation.',
     /** Preview image, ideally 1200×630. A /images/... path works once siteUrl is set. */
-    image: 'https://picsum.photos/seed/wedding-hero/1200/630',
+    image: '/images/4628.jpg',
     /**
      * Your live address, e.g. "https://amelia-and-julian.vercel.app".
      * Needed to turn /images/... paths into full URLs for link previews.
