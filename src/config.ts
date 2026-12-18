@@ -17,31 +17,31 @@ export type Picture = {
 
 export const config = {
   couple: {
-    partnerOne: 'Amelia',
-    partnerTwo: 'Julian',
+    partnerOne: 'Andrew',
+    partnerTwo: 'Micah',
   },
 
   /**
    * Ceremony date and time in ISO format, including the UTC offset of the
    * venue (+08:00 = Philippines). The countdown counts down to this moment.
    */
-  date: '2027-07-23T16:00:00+08:00',
+  date: '2027-01-05T15:00:00+08:00',
   /** Time zone used to display the date and time (IANA name). */
   timeZone: 'Asia/Manila',
 
   venue: {
-    name: 'The Garden Pavilion',
-    address: '123 Placeholder Road, Tagaytay City, Cavite, Philippines',
+    name: 'Jardin de Amor',
+    address: '9206 Mangas 1, Alfonso, Cavite, Philippines',
     /** Optional: paste a Google Maps link. If empty, one is built from the address. */
     mapsUrl: '',
     image: {
-      src: 'https://picsum.photos/seed/wedding-venue/1600/1100',
+      src: '/images/4663.jpg',
       alt: 'The garden pavilion where the celebration will take place',
     } as Picture,
   },
 
   /** Section 4 — revealed word by word as you scroll. */
-  inviteLine: 'we are pleased to cordially invite you to the adventure that is...',
+  inviteLine: 'together with their families, we joyfully invite you to witness the beginning of our forever...',
 
   story: {
     heading: 'our love story',
@@ -51,17 +51,17 @@ export const config = {
       'spoiled dog later, we are ready for our next chapter, and we would love for you to be there.',
     /** 5 to 6 photos. The first one sits on top of the stack. */
     photos: [
-      { src: 'https://picsum.photos/seed/story-1/800/1000', alt: 'Our first photo together', caption: '2019' },
-      { src: 'https://picsum.photos/seed/story-2/800/1000', alt: 'A trip to the beach', caption: 'la union' },
-      { src: 'https://picsum.photos/seed/story-3/800/1000', alt: 'Coffee on a Sunday morning', caption: 'sundays' },
-      { src: 'https://picsum.photos/seed/story-4/800/1000', alt: 'Hiking in the mountains', caption: 'sagada' },
-      { src: 'https://picsum.photos/seed/story-5/800/1000', alt: 'Our dog', caption: 'mochi' },
-      { src: 'https://picsum.photos/seed/story-6/800/1000', alt: 'The proposal', caption: 'she said yes' },
+      { src: '/images/9917.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/4648.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/4668.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/p2.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/0166.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/9906.jpg', alt: 'Andrew and Micah' },
     ] as Picture[],
   },
 
   /** Closing quote shown over the black-and-white photo. */
-  quote: "you're my favourite person to do anything with... for the rest of my life.",
+  quote: 'What therefore God has joined together, let no man separate. — Mark 10:9',
 
   rsvp: {
     /** Last day to reply (YYYY-MM-DD). */
@@ -78,26 +78,26 @@ export const config = {
   images: {
     /** Full-screen hero photo of the couple (landscape works best). */
     hero: {
-      src: 'https://picsum.photos/seed/wedding-hero/1600/1067',
-      alt: 'Amelia and Julian',
+      src: '/images/4628.jpg',
+      alt: 'Andrew and Micah',
     } as Picture,
     /** Exactly 4 photos that slide over the corners of the hero card. */
     collage: [
-      { src: 'https://picsum.photos/seed/collage-1/600/750', alt: 'Laughing together' },
-      { src: 'https://picsum.photos/seed/collage-2/600/750', alt: 'Holding hands' },
-      { src: 'https://picsum.photos/seed/collage-3/600/750', alt: 'A quiet moment' },
-      { src: 'https://picsum.photos/seed/collage-4/600/750', alt: 'Dancing in the kitchen' },
+      { src: '/images/0166.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/4654.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/9906.jpg', alt: 'Andrew and Micah' },
+      { src: '/images/9909.jpg', alt: 'Andrew and Micah' },
     ] as Picture[],
     /** Polaroid that drops in above the date. */
     datePolaroid: {
-      src: 'https://picsum.photos/seed/save-the-date/800/1000',
-      alt: 'Amelia and Julian smiling',
+      src: '/images/p1.jpg',
+      alt: 'Andrew and Micah smiling',
       caption: 'save the date',
     } as Picture,
     /** Closing photo (shown in black and white automatically). */
     closing: {
-      src: 'https://picsum.photos/seed/wedding-closing/1600/1067',
-      alt: 'Amelia and Julian walking together',
+      src: '/images/4785.jpg',
+      alt: 'Andrew and Micah walking together',
     } as Picture,
   },
 
@@ -106,10 +106,10 @@ export const config = {
 
   /** How the link looks when shared on Messenger, WhatsApp, etc. */
   meta: {
-    title: 'Amelia & Julian · July 23, 2027',
-    description: 'You are invited to celebrate the wedding of Amelia & Julian. Tap to open your invitation and RSVP.',
+    title: 'Andrew & Micah · January 5, 2027',
+    description: 'You are invited to celebrate the wedding of Andrew & Micah. Tap to open your invitation.',
     /** Preview image, ideally 1200×630. A /images/... path works once siteUrl is set. */
-    image: 'https://picsum.photos/seed/wedding-hero/1200/630',
+    image: '/images/4628.jpg',
     /**
      * Your live address, e.g. "https://amelia-and-julian.vercel.app".
      * Needed to turn /images/... paths into full URLs for link previews.
