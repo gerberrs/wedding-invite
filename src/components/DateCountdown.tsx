@@ -28,7 +28,7 @@ function Countdown() {
   }, [])
   const { done, parts } = remaining(now)
 
-  if (done) return <p className="font-serif text-2xl italic">today is the day!</p>
+  if (done) return <p className="font-serif text-2xl italic">Today is the day!</p>
 
   return (
     <div className="grid grid-cols-4 gap-2 sm:gap-6" role="timer" aria-label="Time until the wedding">
@@ -134,7 +134,7 @@ export function DateCountdown({ reduced }: { reduced: boolean }) {
         />
 
         <p className="date-reveal body-copy mx-auto mt-16 max-w-md text-lg italic md:text-xl">
-          please join us for the celebration of
+          Please join us for the celebration of
         </p>
         <p className="date-reveal mt-3 font-script text-5xl leading-tight md:text-7xl">{coupleNames}</p>
 

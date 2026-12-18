@@ -40,7 +40,7 @@ const secondary = [
 export function Entourage() {
   return (
     <section id="entourage" className="mx-auto max-w-3xl px-6 py-20 text-center">
-      <Heading title="the entourage" sub="the Ditan–Miranda nuptials" />
+      <Heading title="the entourage" sub="The Ditan–Miranda Nuptials" />
       <div className="grid gap-x-10 md:grid-cols-2">
         <Group title="Bride’s Parents">{lines(['Mr. Cornelio L. Ditan', 'Mrs. Fe V. Ditan'])}</Group>
         <Group title="Groom’s Parents">{lines(['Mr. Elmerito D. Miranda', 'Mrs. Ma. Azucena Q. Miranda'])}</Group>
@@ -88,9 +88,9 @@ const attire = [
 export function DressCode() {
   return (
     <section id="dress-code" className="mx-auto max-w-3xl px-6 py-20 text-center">
-      <Heading title="attire guide" sub="formal / semi-formal" />
+      <Heading title="Attire Guide" sub="Formal / Semi-Formal" />
       <p className="body-copy mx-auto mb-10 max-w-md text-lg">
-        we kindly ask our guests to come in light, elegant attire in the colors of our wedding palette.
+        We kindly ask our guests to come in light, elegant attire in the colors of our wedding palette.
       </p>
       {attire.map((g) => (
         <Group key={g.title} title={g.title}>
@@ -110,12 +110,12 @@ export function DressCode() {
 export function GiftGuide() {
   return (
     <section id="gifts" className="mx-auto max-w-xl px-6 py-20 text-center">
-      <Heading title="gift guide" />
+      <Heading title="Gift Guide" />
       <p className="body-copy text-lg">
-        with all that we have, we are truly blessed. your presence and prayers are all we ask for as we begin this new chapter of our lives.
+        With all that we have, we are truly blessed. Your presence and prayers are all we ask for as we begin this new chapter of our lives.
       </p>
       <p className="body-copy mt-4 text-lg">
-        should you wish to give a gift, a monetary gift would be warmly appreciated as we build our future together.
+        Should you wish to give a gift, a monetary gift would be warmly appreciated as we build our future together.
       </p>
     </section>
   )

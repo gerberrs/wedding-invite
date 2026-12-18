@@ -2,19 +2,18 @@ import { config } from '../config'
 
 const tz = { timeZone: config.timeZone }
 
-/** "july 23, 2027" */
+/** "January 5, 2027" */
 export function longDate(iso = config.date) {
   return new Intl.DateTimeFormat('en-US', { ...tz, month: 'long', day: 'numeric', year: 'numeric' })
     .format(new Date(iso))
-    .toLowerCase()
 }
 
-/** "saturday · 4:00 pm" */
+/** "Saturday · 4:00 PM" */
 export function weekdayTime(iso = config.date) {
   const d = new Date(iso)
   const day = new Intl.DateTimeFormat('en-US', { ...tz, weekday: 'long' }).format(d)
   const time = new Intl.DateTimeFormat('en-US', { ...tz, hour: 'numeric', minute: '2-digit' }).format(d)
-  return `${day} · ${time}`.toLowerCase()
+  return `${day} · ${time}`
 }
 
 /** RSVP deadline "june 1, 2027" (date-only string, so no time zone shifting). */

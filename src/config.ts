@@ -41,12 +41,12 @@ export const config = {
   },
 
   /** Section 4 — revealed word by word as you scroll. */
-  inviteLine: 'together with our families, we joyfully invite you to celebrate the beginning of our forever.',
-  inviteNote: 'please join us as we tie the knot and begin our journey as one.',
+  inviteLine: 'Together with our families, we joyfully invite you to celebrate the beginning of our forever.',
+  inviteNote: 'Please join us as we tie the knot and begin our journey as one.',
   fullNames: 'Andrew Nicole & Micah Fenille',
 
   story: {
-    heading: 'our moments',
+    heading: 'Our Moments',
     text: '',
     /** 5 to 6 photos. The first one sits on top of the stack. */
     photos: [
@@ -91,7 +91,7 @@ export const config = {
     datePolaroid: {
       src: '/images/12.jpg',
       alt: 'Andrew and Micah smiling',
-      caption: 'save the date',
+      caption: 'Save the date',
     } as Picture,
     /** Closing photo (shown in black and white automatically). */
     closing: {
