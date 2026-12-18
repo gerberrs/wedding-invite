@@ -17,21 +17,21 @@ export type Picture = {
 
 export const config = {
   couple: {
-    partnerOne: 'Amelia',
-    partnerTwo: 'Julian',
+    partnerOne: 'Andrew',
+    partnerTwo: 'Micah',
   },
 
   /**
    * Ceremony date and time in ISO format, including the UTC offset of the
    * venue (+08:00 = Philippines). The countdown counts down to this moment.
    */
-  date: '2027-07-23T16:00:00+08:00',
+  date: '2027-01-05T15:00:00+08:00',
   /** Time zone used to display the date and time (IANA name). */
   timeZone: 'Asia/Manila',
 
   venue: {
-    name: 'The Garden Pavilion',
-    address: '123 Placeholder Road, Tagaytay City, Cavite, Philippines',
+    name: 'Jardin de Amor',
+    address: '9206 Mangas 1, Alfonso, Cavite, Philippines',
     /** Optional: paste a Google Maps link. If empty, one is built from the address. */
     mapsUrl: '',
     image: {
@@ -41,7 +41,7 @@ export const config = {
   },
 
   /** Section 4 — revealed word by word as you scroll. */
-  inviteLine: 'we are pleased to cordially invite you to the adventure that is...',
+  inviteLine: 'together with their families, we joyfully invite you to witness the beginning of our forever...',
 
   story: {
     heading: 'our love story',
@@ -61,7 +61,7 @@ export const config = {
   },
 
   /** Closing quote shown over the black-and-white photo. */
-  quote: "you're my favourite person to do anything with... for the rest of my life.",
+  quote: 'What therefore God has joined together, let no man separate. — Mark 10:9',
 
   rsvp: {
     /** Last day to reply (YYYY-MM-DD). */
@@ -79,7 +79,7 @@ export const config = {
     /** Full-screen hero photo of the couple (landscape works best). */
     hero: {
       src: 'https://picsum.photos/seed/wedding-hero/1600/1067',
-      alt: 'Amelia and Julian',
+      alt: 'Andrew and Micah',
     } as Picture,
     /** Exactly 4 photos that slide over the corners of the hero card. */
     collage: [
@@ -91,13 +91,13 @@ export const config = {
     /** Polaroid that drops in above the date. */
     datePolaroid: {
       src: 'https://picsum.photos/seed/save-the-date/800/1000',
-      alt: 'Amelia and Julian smiling',
+      alt: 'Andrew and Micah smiling',
       caption: 'save the date',
     } as Picture,
     /** Closing photo (shown in black and white automatically). */
     closing: {
       src: 'https://picsum.photos/seed/wedding-closing/1600/1067',
-      alt: 'Amelia and Julian walking together',
+      alt: 'Andrew and Micah walking together',
     } as Picture,
   },
 
@@ -106,8 +106,8 @@ export const config = {
 
   /** How the link looks when shared on Messenger, WhatsApp, etc. */
   meta: {
-    title: 'Amelia & Julian · July 23, 2027',
-    description: 'You are invited to celebrate the wedding of Amelia & Julian. Tap to open your invitation and RSVP.',
+    title: 'Andrew & Micah · January 5, 2027',
+    description: 'You are invited to celebrate the wedding of Andrew & Micah. Tap to open your invitation.',
     /** Preview image, ideally 1200×630. A /images/... path works once siteUrl is set. */
     image: 'https://picsum.photos/seed/wedding-hero/1200/630',
     /**

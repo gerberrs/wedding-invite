@@ -67,6 +67,7 @@ export function Closing({ reduced }: { reduced: boolean }) {
       <footer className="px-6 py-20 text-center">
         <p className="font-script text-4xl md:text-5xl">{coupleNames}</p>
         <p className="mt-3 font-serif text-sm tracking-[0.3em] text-ink/60">{longDate()}</p>
+        <p className="mt-6 font-serif text-base italic text-ink/70">“We love, because he first loved us.” — 1 John 4:19</p>
       </footer>
     </>
   )

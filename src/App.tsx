@@ -8,7 +8,7 @@ import { InviteLine } from './components/InviteLine'
 import { LoveStory } from './components/LoveStory'
 import { DateCountdown } from './components/DateCountdown'
 import { Venue } from './components/Venue'
-import { Rsvp } from './components/Rsvp'
+import { Verse, Entourage, DressCode, GiftGuide } from './components/Details'
 import { Closing } from './components/Closing'
 import { MusicToggle } from './components/MusicToggle'
 
@@ -64,11 +64,16 @@ export default function App() {
       <Intro reduced={reduced} onEnter={() => setEntered(true)} />
       <main>
         <HeroCollage entered={entered} reduced={reduced} />
+        <Verse text="What therefore God has joined together, let no man separate." cite="Mark 10:9" />
         <InviteLine reduced={reduced} />
         <LoveStory reduced={reduced} />
         <DateCountdown reduced={reduced} />
         <Venue reduced={reduced} />
-        <Rsvp reduced={reduced} />
+        <Verse text="...for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God." cite="Ruth 1:16" />
+        <Entourage />
+        <Verse text="Love is patient and is kind... bears all things, believes all things, hopes all things, endures all things." cite="1 Corinthians 13:4, 7" />
+        <DressCode />
+        <GiftGuide />
         <Closing reduced={reduced} />
       </main>
       <MusicToggle visible={entered} />
