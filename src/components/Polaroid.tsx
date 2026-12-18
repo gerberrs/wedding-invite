@@ -19,8 +19,11 @@ export function Polaroid({ picture, sizes, rotation = 0, className = '', style, 
       className={`polaroid ${className}`}
       style={{ rotate: `${rotation}deg`, ...style }}
     >
-      <div className="aspect-[4/5] overflow-hidden bg-cream-deep">
-        <Photo picture={picture} sizes={sizes} className="h-full w-full object-cover" />
+      {/* Padding lives here: % padding resolves against the parent's width, which is the figure. */}
+      <div className="polaroid-inner">
+        <div className="aspect-[4/5] overflow-hidden bg-cream-deep">
+          <Photo picture={picture} sizes={sizes} className="h-full w-full object-cover" />
+        </div>
       </div>
       {picture.caption && (
         <figcaption className="absolute inset-x-0 bottom-0 flex h-[16%] items-center justify-center font-script text-[clamp(0.9rem,2.4vw,1.35rem)] leading-none text-ink/80">

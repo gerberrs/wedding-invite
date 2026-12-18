@@ -56,8 +56,10 @@
   .polaroid {
     position: relative;
     background: #fffdf9;
-    padding: 5% 5% 18%;
     box-shadow: var(--shadow-soft);
+  }
+  .polaroid-inner {
+    padding: 5% 5% 18%;
   }
 }
 
