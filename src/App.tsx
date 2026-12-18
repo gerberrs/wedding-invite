@@ -5,6 +5,7 @@ import { useReducedMotion } from './hooks/useReducedMotion'
 import { Intro } from './components/Intro'
 import { HeroCollage } from './components/HeroCollage'
 import { InviteLine } from './components/InviteLine'
+import { LoveStory } from './components/LoveStory'
 import { DateCountdown } from './components/DateCountdown'
 import { Venue } from './components/Venue'
 import { Verse, Entourage, DressCode, GiftGuide } from './components/Details'
@@ -65,6 +66,7 @@ export default function App() {
         <HeroCollage entered={entered} reduced={reduced} />
         <Verse text="What therefore God has joined together, let no man separate." cite="Mark 10:9" />
         <InviteLine reduced={reduced} />
+        <LoveStory reduced={reduced} />
         <DateCountdown reduced={reduced} />
         <Venue reduced={reduced} />
         <Verse text="...for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God." cite="Ruth 1:16" />

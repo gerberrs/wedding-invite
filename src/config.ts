@@ -44,11 +44,8 @@ export const config = {
   inviteLine: 'together with their families, we joyfully invite you to witness the beginning of our forever...',
 
   story: {
-    heading: 'our love story',
-    text:
-      'we met on a rainy tuesday in a tiny bookshop, both reaching for the last copy of the same novel. ' +
-      'we shared it, then coffee, then every weekend after. seven years, two apartments and one very ' +
-      'spoiled dog later, we are ready for our next chapter, and we would love for you to be there.',
+    heading: 'our moments',
+    text: '',
     /** 5 to 6 photos. The first one sits on top of the stack. */
     photos: [
       { src: '/images/9917.jpg', alt: 'Andrew and Micah' },
