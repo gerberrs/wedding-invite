@@ -112,7 +112,7 @@ export const config = {
      * Needed to turn /images/... paths into full URLs for link previews.
      * On Vercel it falls back to the project's production domain automatically.
      */
-    siteUrl: '',
+    siteUrl: 'https://andrew-and-micah-wedding.vercel.app',
   },
 }
 
