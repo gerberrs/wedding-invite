@@ -70,7 +70,7 @@ export function Venue({ reduced }: { reduced: boolean }) {
       </div>
 
       <Rings className="venue-reveal mx-auto mt-14 h-12 w-16" />
-      <p className="venue-reveal mt-6 font-serif text-xs tracking-[0.35em] text-ink/60">the venue</p>
+      <p className="venue-reveal mt-6 font-serif text-xs tracking-[0.35em] text-ink/60">The venue</p>
       <h2 className="venue-reveal mt-3 font-serif text-4xl font-light md:text-6xl">{config.venue.name.toLowerCase()}</h2>
       <p className="venue-reveal body-copy mx-auto mt-4 max-w-sm text-base md:text-lg">{config.venue.address}</p>
       <a
